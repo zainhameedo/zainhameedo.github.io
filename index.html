@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
   <script src="js/site.js"></script>
 </head>
@@ -25,12 +25,43 @@
   <main class="page">
     <section class="intro">
       <h1>Zain Hameed</h1>
+      <div class="dimline" aria-hidden="true">Operations × econometrics</div>
       <p class="lede">I build models of how operations actually run, and use econometrics to tell which changes worked.</p>
       <p>For four years I've done that from the inside, as the analyst operators call when a number doesn't make sense: first on grain origination, processing and freight at <a href="https://www.adm.com">ADM</a>, then on Medicare primary care at <a href="https://www.oakstreethealth.com">Oak Street Health</a>. The work is usually the same shape. Find out what the business means by its own words, write that down as data models someone can test, and then answer the question that started it.</p>
       <p>I studied economics at the University of Michigan. I'm most interested in companies that make physical things, and in the state capacity and industrial base those things depend on.</p>
     </section>
 
     <h2 class="label section-label" id="work">Selected work</h2>
+
+    <a class="feature" href="projects/plains-builders.html">
+      <svg class="art draw" viewBox="0 0 640 200" role="img" aria-label="Homes permitted per 1,000 residents a year, 2021 to 2025: Sioux Falls 12.0, Nashville 11.7, Phoenix 9.0, Dallas 8.9, Atlanta 6.4, Sun Belt median 5.3, Midwest and Northeast median 2.5">
+        <g style="font-family:var(--mono);font-size:11px">
+          <line x1="170" y1="12" x2="170" y2="190" style="stroke:var(--line);opacity:.5"/>
+          <line x1="170" y1="24" x2="585" y2="24" style="stroke:var(--accent);stroke-width:12"/>
+          <line x1="170" y1="48" x2="575" y2="48" style="stroke:var(--faint);stroke-width:12"/>
+          <line x1="170" y1="72" x2="481" y2="72" style="stroke:var(--faint);stroke-width:12"/>
+          <line x1="170" y1="96" x2="478" y2="96" style="stroke:var(--faint);stroke-width:12"/>
+          <line x1="170" y1="120" x2="391" y2="120" style="stroke:var(--faint);stroke-width:12"/>
+          <line x1="170" y1="148" x2="353" y2="148" style="stroke:var(--blue);stroke-width:2;stroke-dasharray:4 3"/>
+          <line x1="170" y1="174" x2="256" y2="174" style="stroke:var(--blue);stroke-width:12"/>
+          <text x="160" y="28" text-anchor="end" style="fill:var(--accent)">SIOUX FALLS, SD</text>
+          <text x="160" y="52" text-anchor="end">NASHVILLE</text>
+          <text x="160" y="76" text-anchor="end">PHOENIX</text>
+          <text x="160" y="100" text-anchor="end">DALLAS</text>
+          <text x="160" y="124" text-anchor="end">ATLANTA</text>
+          <text x="160" y="152" text-anchor="end" style="fill:var(--blue)">SUN BELT MEDIAN</text>
+          <text x="160" y="178" text-anchor="end" style="fill:var(--blue)">MIDWEST MEDIAN</text>
+          <text x="593" y="28" style="fill:var(--accent)">12.0</text>
+          <text x="361" y="152" style="fill:var(--blue)">5.3</text>
+          <text x="264" y="178" style="fill:var(--blue)">2.5</text>
+        </g>
+      </svg>
+      <div class="body">
+        <div class="meta">December 2026 · Census, BLS, Zillow · pandas, statsmodels, D3</div>
+        <h3>Plains builders <span class="stamp">NEW</span></h3>
+        <p>Sioux Falls permits more homes per resident than Dallas, Phoenix or Atlanta. A handful of Midwest metros build at Sun Belt rates, and holding demand fixed, the places that build see slower price growth.</p>
+      </div>
+    </a>
 
     <a class="feature" href="materiel/">
       <svg class="art" viewBox="0 0 640 200" role="img" aria-label="Suppliers connected to parts connected to three products">
@@ -75,6 +106,16 @@
         <span class="what">Five search algorithms race through one maze. The difference between them is how much they know about where they're going.</span>
       </li>
     </ul>
+
+    <h2 class="label section-label" id="revisions">Revisions</h2>
+    <table class="revs">
+      <thead><tr><th>REV</th><th>DATE</th><th>DESCRIPTION</th></tr></thead>
+      <tbody>
+        <tr><td>C</td><td>2026-12-19</td><td>Redrawn as a drafting sheet. Added Plains builders.</td></tr>
+        <tr><td>B</td><td>2026-10-26</td><td>Rebuilt around Materiel and five projects on public data.</td></tr>
+        <tr><td>A</td><td>2025-03-11</td><td>First issue: blog posts, a maze, and a population map.</td></tr>
+      </tbody>
+    </table>
 
     <h2 class="label section-label" id="elsewhere">Elsewhere</h2>
     <p class="elsewhere">

@@ -1,21 +1,27 @@
 /* zainhameedo.com — one stylesheet for every page. */
 
+/* Theme: a drafting sheet. Light is vellum with a blue grid; dark is a cyanotype blueprint.
+   Every chart reads these variables, so both themes carry through the project pages. */
 :root {
-  --paper: #faf8f4;
-  --ink: #1d1c1a;
-  --muted: #6b675f;
-  --faint: #9f998e;
-  --rule: #e4dfd5;
-  --wash: #f3efe7;
-  --accent: #b4441f;
-  --accent-soft: rgba(180, 68, 31, 0.12);
-  --blue: #2f5d84;
-  --blue-soft: rgba(47, 93, 132, 0.14);
-  --good: #3d7a52;
+  --paper: #f3f0e6;
+  --ink: #15233f;
+  --muted: #4d5a72;
+  --faint: #8590a3;
+  --rule: #c9cfd9;
+  --wash: #e9e5d8;
+  --accent: #cf3b1b;              /* redline pencil */
+  --accent-soft: rgba(207, 59, 27, 0.12);
+  --blue: #1f5aa8;
+  --blue-soft: rgba(31, 90, 168, 0.13);
+  --good: #2f7a4f;
+  --grid-minor: rgba(31, 90, 168, 0.07);
+  --grid-major: rgba(31, 90, 168, 0.14);
+  --line: #15233f;                /* frame and dimension lines */
 
   --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --draft: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
 
   --measure: 40rem;
   --wide: 66rem;
@@ -24,33 +30,39 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #141413;
-    --ink: #e8e5de;
-    --muted: #a39e94;
-    --faint: #6f6a62;
-    --rule: #2c2a27;
-    --wash: #1c1b19;
-    --accent: #e27a52;
-    --accent-soft: rgba(226, 122, 82, 0.16);
-    --blue: #86abcc;
-    --blue-soft: rgba(134, 171, 204, 0.16);
-    --good: #7fb592;
+    --paper: #0d3768;
+    --ink: #f1f6fc;
+    --muted: #bcd0e8;
+    --faint: #86a6cc;
+    --rule: rgba(214, 232, 255, 0.24);
+    --wash: #114177;
+    --accent: #ffb04a;
+    --accent-soft: rgba(255, 176, 74, 0.18);
+    --blue: #9fd6ff;
+    --blue-soft: rgba(159, 214, 255, 0.16);
+    --good: #9be3b5;
+    --grid-minor: rgba(214, 232, 255, 0.06);
+    --grid-major: rgba(214, 232, 255, 0.12);
+    --line: #e3eefb;
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --paper: #141413;
-  --ink: #e8e5de;
-  --muted: #a39e94;
-  --faint: #6f6a62;
-  --rule: #2c2a27;
-  --wash: #1c1b19;
-  --accent: #e27a52;
-  --accent-soft: rgba(226, 122, 82, 0.16);
-  --blue: #86abcc;
-  --blue-soft: rgba(134, 171, 204, 0.16);
-  --good: #7fb592;
+  --paper: #0d3768;
+  --ink: #f1f6fc;
+  --muted: #bcd0e8;
+  --faint: #86a6cc;
+  --rule: rgba(214, 232, 255, 0.24);
+  --wash: #114177;
+  --accent: #ffb04a;
+  --accent-soft: rgba(255, 176, 74, 0.18);
+  --blue: #9fd6ff;
+  --blue-soft: rgba(159, 214, 255, 0.16);
+  --good: #9be3b5;
+  --grid-minor: rgba(214, 232, 255, 0.06);
+  --grid-major: rgba(214, 232, 255, 0.12);
+  --line: #e3eefb;
   color-scheme: dark;
 }
 
@@ -60,7 +72,14 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(var(--grid-minor) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-minor) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+  background-position: -1px -1px;
   color: var(--ink);
   font-family: var(--serif);
   font-size: 1.1875rem;
@@ -132,19 +151,19 @@ footer.site-footer a:hover { color: var(--ink); }
 
 /* Type -------------------------------------------------------------------- */
 
-h1, h2, h3 { font-weight: 500; line-height: 1.2; letter-spacing: -0.012em; }
-h1 { font-size: 2.5rem; margin: 0 0 0.75rem; }
-h2 { font-size: 1.5rem; margin: 3.25rem 0 0.75rem; }
+h1, h2, h3 { font-family: var(--draft); font-weight: 600; line-height: 1.1; letter-spacing: 0.005em; }
+h1 { font-size: 3.25rem; margin: 0 0 0.75rem; text-transform: uppercase; letter-spacing: 0.01em; }
+h2 { font-size: 1.75rem; margin: 3.25rem 0 0.75rem; }
 h3 { font-size: 1.1875rem; margin: 2rem 0 0.5rem; }
 p { margin: 0 0 1.1rem; }
 .lede { font-size: 1.375rem; line-height: 1.5; color: var(--ink); }
 .muted { color: var(--muted); }
-.meta { font-family: var(--sans); font-size: 0.8125rem; color: var(--faint); letter-spacing: 0.01em; }
+.meta { font-family: var(--mono); font-size: 0.75rem; color: var(--faint); letter-spacing: 0.02em; }
 .label {
-  font-family: var(--sans);
+  font-family: var(--mono);
   font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-weight: 500;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--faint);
 }
@@ -179,7 +198,7 @@ blockquote {
 
 /* Home -------------------------------------------------------------------- */
 
-.intro h1 { font-size: 2.25rem; }
+.intro h1 { font-size: clamp(3.25rem, 9vw, 5.5rem); line-height: 0.95; margin-bottom: 0.4rem; }
 .intro p { max-width: 36rem; }
 
 .section-label { margin: 3.5rem 0 1rem; }
@@ -194,16 +213,17 @@ blockquote {
   margin: 0;
 }
 .entries li:last-child { border-bottom: 1px solid var(--rule); }
-.entries a.title { text-decoration: none; font-size: 1.1875rem; }
+.entries a.title { text-decoration: none; font-family: var(--draft); font-weight: 600; font-size: 1.5rem; letter-spacing: 0.01em; }
 .entries a.title:hover { color: var(--accent); }
-.entries .when { font-family: var(--sans); font-size: 0.8125rem; color: var(--faint); white-space: nowrap; padding-top: 0.3rem; }
+.entries .when { font-family: var(--mono); font-size: 0.8125rem; color: var(--faint); white-space: nowrap; padding-top: 0.3rem; }
 .entries .what { grid-column: 1 / -1; color: var(--muted); font-size: 1rem; line-height: 1.5; }
 
 .feature {
   display: block;
+  position: relative;
   text-decoration: none;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
+  border: 1px solid var(--line);
+  border-radius: 0;
   overflow: hidden;
   background: var(--wash);
   transition: border-color 0.2s;
@@ -211,7 +231,7 @@ blockquote {
 .feature:hover { border-color: var(--faint); }
 .feature .art { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--rule); background: var(--paper); }
 .feature .body { padding: 1.1rem 1.25rem 1.25rem; }
-.feature .body h3 { margin: 0.25rem 0 0.35rem; font-size: 1.375rem; }
+.feature .body h3 { margin: 0.25rem 0 0.35rem; font-size: 1.875rem; text-transform: uppercase; }
 .feature .body p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
 
 .elsewhere { display: flex; gap: 1.5rem; flex-wrap: wrap; font-family: var(--sans); font-size: 0.875rem; }
@@ -260,7 +280,7 @@ figcaption {
 figcaption b { color: var(--ink); font-weight: 600; }
 
 .fig-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
-.fig-title { font-family: var(--sans); font-size: 0.875rem; font-weight: 600; }
+.fig-title { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; }
 .fig-sub { font-family: var(--sans); font-size: 0.8125rem; color: var(--muted); }
 
 .panel { background: var(--wash); border: 1px solid var(--rule); border-radius: 8px; }
@@ -296,7 +316,7 @@ svg text.halo, #est-canvas text { paint-order: stroke; stroke: var(--paper); str
   z-index: 50;
   background: var(--ink);
   color: var(--paper);
-  font-family: var(--sans);
+  font-family: var(--mono);
   font-size: 0.75rem;
   line-height: 1.45;
   padding: 0.45rem 0.6rem;
@@ -454,3 +474,79 @@ svg text.halo, #est-canvas text { paint-order: stroke; stroke: var(--paper); str
   .tbl { font-size: 0.75rem; }
   .tbl th, .tbl td { padding: 0.35rem 0.4rem; }
 }
+
+/* Drafting sheet ---------------------------------------------------------- */
+
+/* The sheet border, with zone letters and numbers along the margins, drawn by js/site.js. */
+.sheet-frame { position: fixed; inset: 10px; pointer-events: none; z-index: 0; border: 1.5px solid var(--line); opacity: 0.5; }
+.sheet-frame::after { content: ""; position: absolute; inset: 14px; border: 1px solid var(--line); opacity: 0.6; }
+.sheet-frame .z { position: absolute; font: 500 9px/1 var(--mono); color: var(--line); letter-spacing: 0.05em; }
+.site-header, main, footer.site-footer { position: relative; z-index: 1; }
+
+.site-header .home, .site-header nav a, .mode { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.site-header .home { font-weight: 500; }
+.mode::before { content: "["; margin-right: 0.3em; }
+.mode::after { content: "]"; margin-left: 0.3em; }
+
+/* Dimension line: |<---- label ---->| */
+.dimline { display: flex; align-items: center; gap: 0.6rem; font: 500 0.6875rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); margin: 0.5rem 0 2.25rem; }
+.dimline::before, .dimline::after { content: ""; flex: 1; height: 11px; border-top: 1px solid currentColor; position: relative; top: 5px; }
+.dimline::before { border-left: 1px solid currentColor; }
+.dimline::after { border-right: 1px solid currentColor; }
+.dimline i { width: 0; height: 0; border: 4px solid transparent; position: relative; top: 0; }
+
+/* Drawing register: every entry gets a drawing number. */
+.entries { counter-reset: dwg 2; }
+.entries li { counter-increment: dwg; grid-template-columns: 4.5rem 1fr auto; border-top-color: var(--line); }
+.entries li::before { content: "ZH-" counter(dwg, decimal-leading-zero); font: 500 0.75rem/1 var(--mono); color: var(--blue); padding-top: 0.55rem; grid-row: span 2; letter-spacing: 0.04em; }
+.entries li:last-child { border-bottom-color: var(--line); }
+.entries .what { grid-column: 2 / -1; }
+
+/* Corner registration ticks on feature cards, and the redline "new" stamp. */
+.feature::before, .feature::after { content: ""; position: absolute; width: 14px; height: 14px; border: 0 solid var(--accent); z-index: 2; }
+.feature::before { top: 6px; left: 6px; border-top-width: 2px; border-left-width: 2px; }
+.feature::after { bottom: 6px; right: 6px; border-bottom-width: 2px; border-right-width: 2px; }
+.feature .art { border-bottom-color: var(--line); }
+.feature + .feature { margin-top: 1.25rem; }
+.stamp { display: inline-block; font: 600 0.6875rem/1 var(--mono); letter-spacing: 0.14em; color: var(--accent); border: 1.5px solid var(--accent); padding: 0.25rem 0.45rem; transform: rotate(-4deg); margin-left: 0.6rem; vertical-align: 0.35rem; }
+
+/* Title block and revision table. The title block is appended to every page by js/site.js. */
+.title-block { position: relative; z-index: 1; max-width: var(--wide); margin: 4rem auto 0; padding: 0 1rem; }
+.title-block table { margin-left: auto; border-collapse: collapse; font-family: var(--mono); font-size: 0.6875rem; color: var(--ink); background: var(--paper); width: min(100%, 32rem); }
+.title-block td { border: 1px solid var(--line); padding: 0.35rem 0.55rem; vertical-align: top; }
+.title-block td span { display: block; font-size: 0.5625rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); margin-bottom: 0.15rem; }
+.title-block td.t { font-family: var(--draft); font-size: 1.125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.02em; }
+.revs { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 0.75rem; margin-top: 1rem; background: var(--paper); }
+.revs th, .revs td { border: 1px solid var(--line); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+.revs th { font-weight: 500; font-size: 0.625rem; letter-spacing: 0.12em; color: var(--faint); }
+.revs td:first-child { color: var(--accent); font-weight: 600; width: 3rem; text-align: center; }
+.revs td:nth-child(2) { white-space: nowrap; color: var(--muted); }
+
+/* CAD cursor: faint crosshair lines and a coordinate readout. Pointer devices only. */
+.xhair-h, .xhair-v { position: fixed; pointer-events: none; z-index: 40; background: var(--blue); opacity: 0; transition: opacity 0.2s; }
+.xhair-h { left: 0; right: 0; height: 1px; top: 0; }
+.xhair-v { top: 0; bottom: 0; width: 1px; left: 0; }
+body.xhair-on .xhair-h, body.xhair-on .xhair-v { opacity: 0.14; }
+.coords { position: fixed; left: 34px; bottom: 30px; z-index: 41; pointer-events: none; font: 500 0.625rem/1.35 var(--mono); letter-spacing: 0.08em; color: var(--blue); background: var(--paper); padding: 0.25rem 0.45rem; border: 1px solid var(--rule); opacity: 0; transition: opacity 0.2s; white-space: pre; }
+body.xhair-on .coords { opacity: 0.95; }
+
+/* Drafted-in entrance for line art. */
+.draw path, .draw line { stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 2.4s ease-out forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+@media (max-width: 860px), (hover: none) {
+  .sheet-frame, .xhair-h, .xhair-v, .coords { display: none; }
+}
+@media (max-width: 560px) {
+  h1 { font-size: 2.5rem; }
+  .entries li { grid-template-columns: 1fr auto; }
+  .entries li::before { grid-row: auto; grid-column: 1 / -1; padding-top: 0; }
+  .entries .what { grid-column: 1 / -1; }
+}
+@media print { .sheet-frame, .xhair-h, .xhair-v, .coords { display: none; } }
+
+/* Drafting sheets have square corners. */
+.callout, .stats, .panel, .embed, .shot, .seg, select, .seg button, .play, .maze-button, pre { border-radius: 0; }
+.callout, .stats { border-color: var(--line); background: var(--line); }
+.callout b, .stats b { font-family: var(--draft); font-weight: 600; font-size: 1.75rem; letter-spacing: 0; }
+.callout span, .stats span { font-family: var(--mono); font-size: 0.6875rem; line-height: 1.4; display: block; }
