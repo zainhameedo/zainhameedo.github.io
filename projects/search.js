@@ -214,7 +214,7 @@
 
   document.getElementById("run").addEventListener("click", run);
   document.getElementById("new").addEventListener("click", () => { makeMaze(); reset(); document.getElementById("summary").textContent = ""; });
-  new MutationObserver(() => ALGOS.forEach(([k]) => draw(k, runs[k] && runs[k].st))).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => ALGOS.forEach(([k]) => draw(k, runs[k] && runs[k].st)));
 
   makeMaze(); reset();
   // A link ending in #run starts the race at full speed.

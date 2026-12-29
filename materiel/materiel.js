@@ -420,7 +420,7 @@
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`)
       .call(d3.axisLeft(y).ticks(4).tickFormat(d3.format(",.0f")).tickSize(0)).select(".domain").remove();
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`)
-      .call(d3.axisBottom(x).ticks(6).tickSizeOuter(0));
+      .call(d3.axisBottom(x).ticks(W > 600 ? 6 : 3).tickSizeOuter(0));
 
     svg.append("rect").attr("x", x(launch)).attr("y", m.t).attr("width", W - m.r - x(launch)).attr("height", H - m.t - m.b)
       .style("fill", "var(--wash)");

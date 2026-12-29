@@ -4,185 +4,119 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zain Hameed</title>
-  <meta name="description" content="Zain Hameed. Models of how operations actually run, and econometrics to tell which changes worked.">
+  <meta name="description" content="Data analyst working on operations: grain, milling and freight at ADM, then Medicare primary care at Oak Street Health. Projects on supply chains, prices and housing.">
+  <meta property="og:title" content="Zain Hameed">
+  <meta property="og:description" content="Data analyst working on operations. Projects on supply chains, prices and housing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zainhameedo.com/">
+  <meta property="og:image" content="https://zainhameedo.com/assets/images/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://zainhameedo.com/">
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
-  <script src="js/site.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <span></span>
-    <nav>
-      <a href="#work">Work</a>
-      <a href="#elsewhere">Contact</a>
-      <button class="mode" type="button" aria-label="Toggle dark mode">Dark</button>
-    </nav>
-  </header>
-
   <main class="page">
-    <section class="intro">
-      <h1>Zain Hameed</h1>
-      <div class="dimline" aria-hidden="true">Operations × econometrics</div>
-      <p class="lede">I build models of how operations actually run, and use econometrics to tell which changes worked.</p>
-      <p>For four years I've done that from the inside, as the analyst operators call when a number doesn't make sense: first on grain origination, processing and freight at <a href="https://www.adm.com">ADM</a>, then on Medicare primary care at <a href="https://www.oakstreethealth.com">Oak Street Health</a>. The work is usually the same shape. Find out what the business means by its own words, write that down as data models someone can test, and then answer the question that started it.</p>
-      <p>I studied economics at the University of Michigan. I'm most interested in companies that make physical things, and in the state capacity and industrial base those things depend on.</p>
-    </section>
-
-    <h2 class="label section-label" id="work">Selected work</h2>
-
-    <a class="feature" href="projects/plains-builders.html">
-      <svg class="art draw" viewBox="0 0 640 200" role="img" aria-label="Homes permitted per 1,000 residents a year, 2021 to 2025: Sioux Falls 12.0, Nashville 11.7, Phoenix 9.0, Dallas 8.9, Atlanta 6.4, Sun Belt median 5.3, Midwest and Northeast median 2.5">
-        <g style="font-family:var(--mono);font-size:11px">
-          <line x1="170" y1="12" x2="170" y2="190" style="stroke:var(--line);opacity:.5"/>
-          <line x1="170" y1="24" x2="585" y2="24" style="stroke:var(--accent);stroke-width:12"/>
-          <line x1="170" y1="48" x2="575" y2="48" style="stroke:var(--faint);stroke-width:12"/>
-          <line x1="170" y1="72" x2="481" y2="72" style="stroke:var(--faint);stroke-width:12"/>
-          <line x1="170" y1="96" x2="478" y2="96" style="stroke:var(--faint);stroke-width:12"/>
-          <line x1="170" y1="120" x2="391" y2="120" style="stroke:var(--faint);stroke-width:12"/>
-          <line x1="170" y1="148" x2="353" y2="148" style="stroke:var(--blue);stroke-width:2;stroke-dasharray:4 3"/>
-          <line x1="170" y1="174" x2="256" y2="174" style="stroke:var(--blue);stroke-width:12"/>
-          <text x="160" y="28" text-anchor="end" style="fill:var(--accent)">SIOUX FALLS, SD</text>
-          <text x="160" y="52" text-anchor="end">NASHVILLE</text>
-          <text x="160" y="76" text-anchor="end">PHOENIX</text>
-          <text x="160" y="100" text-anchor="end">DALLAS</text>
-          <text x="160" y="124" text-anchor="end">ATLANTA</text>
-          <text x="160" y="152" text-anchor="end" style="fill:var(--blue)">SUN BELT MEDIAN</text>
-          <text x="160" y="178" text-anchor="end" style="fill:var(--blue)">MIDWEST MEDIAN</text>
-          <text x="593" y="28" style="fill:var(--accent)">12.0</text>
-          <text x="361" y="152" style="fill:var(--blue)">5.3</text>
-          <text x="264" y="178" style="fill:var(--blue)">2.5</text>
-        </g>
-      </svg>
-      <div class="body">
-        <div class="meta">December 2026 · Census, BLS, Zillow · pandas, statsmodels, D3</div>
-        <h3>Plains builders <span class="stamp">NEW</span></h3>
-        <p>Sioux Falls permits more homes per resident than Dallas, Phoenix or Atlanta. A handful of Midwest metros build at Sun Belt rates, and holding demand fixed, the places that build see slower price growth.</p>
-      </div>
-    </a>
-
-    <a class="feature" href="materiel/">
-      <svg class="art" viewBox="0 0 640 200" role="img" aria-label="Suppliers connected to parts connected to three products">
-        <g id="art"></g>
-      </svg>
-      <div class="body">
-        <div class="meta">October 2026 · SQLMesh, Iceberg, Flyte, DuckDB, statsmodels, D3</div>
-        <h3>Materiel</h3>
-        <p>A working model of a defense hardware manufacturer, from purchase order to fielded unit. It traces what a supplier failure would stop, ranks the parts most likely to halt production, and shows why the obvious way to evaluate a supplier program gets the sign wrong.</p>
-      </div>
-    </a>
-
-    <a class="feature" href="philosopher-showdown/">
-      <svg class="art" viewBox="0 0 640 200" role="img" aria-label="Pixel art of Socrates, Nietzsche and Wollstonecraft facing Keynes, Darwin and Zhuangzi">
-        <image href="assets/images/philosopher-showdown.png" x="0" y="10" width="640" height="160"/>
-        <g style="font-family:var(--mono);font-size:10px" text-anchor="middle">
-          <line x1="16" y1="170" x2="306" y2="170" style="stroke:var(--line)"/>
-          <line x1="334" y1="170" x2="624" y2="170" style="stroke:var(--line)"/>
-          <text x="66" y="187" style="font-family:var(--mono);font-size:10px">SOCRATES</text>
-          <text x="170" y="187" style="font-family:var(--mono);font-size:10px">NIETZSCHE</text>
-          <text x="274" y="187" style="font-family:var(--mono);font-size:10px">WOLLSTONECRAFT</text>
-          <text x="366" y="187" style="font-family:var(--mono);font-size:10px">KEYNES</text>
-          <text x="470" y="187" style="font-family:var(--mono);font-size:10px">DARWIN</text>
-          <text x="574" y="187" style="font-family:var(--mono);font-size:10px">ZHUANGZI</text>
-          <text x="320" y="174" style="font-family:var(--mono);font-size:12px;font-weight:600;fill:var(--accent)">VS</text>
-        </g>
-      </svg>
-      <div class="body">
-        <div class="meta">December 2026 · Browser game · JavaScript</div>
-        <h3>Philosopher Showdown <span class="stamp">PLAY</span></h3>
-        <p>Sixty philosophers, economists and scientists fight with ideas. Pick four, learn which ideas beat which, and take on the computer or a friend beside you.</p>
-      </div>
-    </a>
-
-    <ul class="entries" style="margin-top:1.75rem">
-      <li>
-        <a class="title" href="projects/money-and-prices.html">Money and prices</a>
-        <span class="when">2026</span>
-        <span class="what">Friedman's rule tested on every country with data. Inflation tracks money growth one for one above 40% a year, and only weakly below 10%.</span>
-      </li>
-      <li>
-        <a class="title" href="projects/great-stagnation.html">The great stagnation, measured</a>
-        <span class="when">2026</span>
-        <span class="what">Postwar productivity grew 2.8% a year, then about half that. At the old pace, Americans would produce 68% more per hour today.</span>
-      </li>
-      <li>
-        <a class="title" href="projects/learning-curves.html">Learning by doing</a>
-        <span class="when">2026</span>
-        <span class="what">Solar modules got 500 times cheaper as capacity doubled 22 times. Wright's law, tested on prices it hadn't seen.</span>
-      </li>
-      <li>
-        <a class="title" href="projects/economic-forecasting.html">Forecasts that can be wrong</a>
-        <span class="when">2026</span>
-        <span class="what">Twenty-five years of economic forecasts made in real time, scored against the simplest possible guess. The guess is hard to beat.</span>
-      </li>
-      <li>
-        <a class="title" href="projects/us-pop-density.html">Where Americans went</a>
-        <span class="when">2026</span>
-        <span class="what">125 years of state populations and the walk of the country's center of population from Indiana into the Missouri Ozarks.</span>
-      </li>
-      <li>
-        <a class="title" href="projects/pathfinding-maze.html">What a heuristic knows</a>
-        <span class="when">2026</span>
-        <span class="what">Five search algorithms race through one maze. The difference between them is how much they know about where they're going.</span>
-      </li>
-    </ul>
-
-    <h2 class="label section-label" id="revisions">Revisions</h2>
-    <table class="revs">
-      <thead><tr><th>REV</th><th>DATE</th><th>DESCRIPTION</th></tr></thead>
-      <tbody>
-        <tr><td>D</td><td>2026-12-28</td><td>Added Philosopher Showdown, a game.</td></tr>
-        <tr><td>C</td><td>2026-12-19</td><td>Redrawn as a drafting sheet. Added Plains builders.</td></tr>
-        <tr><td>B</td><td>2026-10-26</td><td>Rebuilt around Materiel and five projects on public data.</td></tr>
-        <tr><td>A</td><td>2025-03-11</td><td>First issue: blog posts, a maze, and a population map.</td></tr>
-      </tbody>
-    </table>
-
-    <h2 class="label section-label" id="elsewhere">Elsewhere</h2>
-    <p class="elsewhere">
+    <h1>Zain Hameed</h1>
+    <p class="lede">I'm a data analyst who works on operations. I started on grain, milling and rail freight at ADM, then moved to Medicare primary care at Oak Street Health.</p>
+    <p>I build the data models a business runs its numbers on, and I use econometrics to check whether a change worked. I'm most interested in companies that make physical things.</p>
+    <p class="links">
       <a href="mailto:zainhameed99@gmail.com">zainhameed99@gmail.com</a>
       <a href="https://github.com/zainhameedo">GitHub</a>
       <a href="https://www.linkedin.com/in/zain-hameed/">LinkedIn</a>
       <a href="https://x.com/ZainHameedo">X</a>
     </p>
+
+    <h2 class="first" id="work">Projects</h2>
+
+    <section class="work">
+      <a class="art" href="materiel/" tabindex="-1" aria-hidden="true">
+<!--fig:materiel--><svg viewBox="0 0 480 260"><text x="0.0" y="16.0" text-anchor="start" class="cap">Estimated effect of a supplier program on defects</text><line x1="167.7" y1="40.0" x2="167.7" y2="232.0" style="stroke:var(--faint);stroke-width:1"/><line x1="75.7" y1="40.0" x2="75.7" y2="232.0" style="stroke:var(--blue);stroke-width:2;stroke-dasharray:4 3"/><text x="179.7" y="60.0" text-anchor="start">Enrolled suppliers against the rest</text><circle cx="433.2" cy="80.0" r="6" style="fill:var(--accent);opacity:1"/><text x="421.2" y="85.0" text-anchor="end" class="hot">+101%</text><text x="179.7" y="122.0" text-anchor="start">Enrolled suppliers, before and after</text><circle cx="116.4" cy="142.0" r="6" style="fill:var(--faint);opacity:1"/><text x="179.7" y="147.0" text-anchor="start">−20%</text><text x="179.7" y="184.0" text-anchor="start" class="em">Difference-in-differences</text><line x1="75.7" y1="204.0" x2="96.5" y2="204.0" style="stroke:var(--ink);stroke-width:2"/><circle cx="85.8" cy="204.0" r="6" style="fill:var(--ink);opacity:1"/><text x="179.7" y="209.0" text-anchor="start" class="em">−31%</text><text x="167.7" y="252.0" text-anchor="middle">no effect</text><text x="75.7" y="252.0" text-anchor="middle">true effect</text></svg><!--/fig-->
+      </a>
+      <div>
+        <h3><a href="materiel/">Materiel: supply risk at a hardware manufacturer</a></h3>
+        <p>A data pipeline for a simulated defense manufacturer with 60 suppliers, 83 parts and three products. It shows which builds stop if a supplier fails, which parts are likeliest to halt the line, and how much of the fleet is working.</p>
+        <p>I planted a 35% quality improvement in the data to test the analysis. Comparing enrolled suppliers with the rest says the program doubled defects. Difference-in-differences recovers most of the real effect.</p>
+        <p class="meta">Iceberg, SQLMesh, DuckDB, Flyte, statsmodels. <a href="https://github.com/zainhameedo/materiel">Code</a></p>
+      </div>
+    </section>
+
+    <section class="work">
+      <a class="art" href="squeezed/" tabindex="-1" aria-hidden="true">
+<!--fig:squeezed--><svg viewBox="0 0 480 330"><text x="0.0" y="16.0" text-anchor="start" class="cap">Highest price in the next two years, against the old price</text><line x1="34.0" y1="261.6" x2="472.0" y2="261.6" style="stroke:var(--faint);stroke-width:1"/><text x="28.0" y="265.6" text-anchor="end">1×</text><line x1="34.0" y1="173.6" x2="472.0" y2="173.6" style="stroke:var(--rule);stroke-width:1"/><text x="28.0" y="177.6" text-anchor="end">2×</text><line x1="34.0" y1="122.1" x2="472.0" y2="122.1" style="stroke:var(--rule);stroke-width:1"/><text x="28.0" y="126.1" text-anchor="end">3×</text><line x1="34.0" y1="57.2" x2="472.0" y2="57.2" style="stroke:var(--rule);stroke-width:1"/><text x="28.0" y="61.2" text-anchor="end">5×</text><text x="34.0" y="308.0" text-anchor="middle">0%</text><text x="143.5" y="308.0" text-anchor="middle">25%</text><text x="253.0" y="308.0" text-anchor="middle">50%</text><text x="362.5" y="308.0" text-anchor="middle">75%</text><text x="472.0" y="308.0" text-anchor="end">100%</text><text x="257.0" y="326.0" text-anchor="middle">Supplier's share of world supply</text><circle cx="452.7" cy="215.9" r="5" style="fill:var(--accent);opacity:1"/><text x="443.7" y="196.9" text-anchor="end" class="em">US soybean ban, 1973</text><circle cx="164.1" cy="49.1" r="5" style="fill:var(--accent);opacity:1"/><text x="173.1" y="54.1" text-anchor="start" class="em">Arab oil embargo, 1973</text><circle cx="139.6" cy="60.7" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="74.7" cy="135.1" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="225.4" cy="257.4" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="403.2" cy="251.4" r="5" style="fill:var(--accent);opacity:1"/><text x="394.2" y="247.4" text-anchor="end" class="em">US grain embargo, 1980</text><circle cx="79.1" cy="259.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="63.3" cy="184.1" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="139.6" cy="148.6" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="53.7" cy="185.0" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="114.2" cy="132.8" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="349.8" cy="211.8" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="181.6" cy="197.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="114.2" cy="113.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="93.6" cy="189.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="165.8" cy="249.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="43.2" cy="218.0" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="57.2" cy="260.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="288.0" cy="201.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="144.8" cy="231.4" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="349.8" cy="261.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="60.3" cy="248.7" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="115.9" cy="154.3" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="90.1" cy="252.5" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="163.6" cy="214.0" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="210.1" cy="192.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="362.9" cy="203.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="154.4" cy="210.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="100.6" cy="234.4" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="109.8" cy="108.0" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="89.6" cy="213.2" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="66.8" cy="195.7" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="192.1" cy="177.0" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="280.6" cy="233.2" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="51.1" cy="222.0" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="194.3" cy="222.6" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="67.7" cy="278.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="101.0" cy="228.9" r="5" style="fill:var(--blue);opacity:0.6"/><circle cx="271.0" cy="101.5" r="5" style="fill:var(--accent);opacity:1"/><text x="280.0" y="106.5" text-anchor="start" class="em">Cocoa, 2023</text></svg><!--/fig-->
+      </a>
+      <div>
+        <h3><a href="squeezed/">Squeezed: what prices did in 39 supply cutoffs</a></h3>
+        <p>Embargoes, wars, strikes and crop failures since 1973. The supplier's market share had almost no correlation with how far the price rose (0.02), and 24 of the 39 prices were at or near their old level within a year.</p>
+        <p>It also scores the World Bank's forecasts after 17 of them. They were too high in 12. A separate section follows prices since the Hormuz closure in 2026.</p>
+        <p class="meta">World Bank, USDA, USGS and FRED data. <a href="https://github.com/zainhameedo/zainhameedo.github.io/tree/main/squeezed">Code and data</a></p>
+      </div>
+    </section>
+
+    <section class="work">
+      <a class="art" href="woody/" tabindex="-1" aria-hidden="true">
+        <img src="assets/images/woody.jpg" width="1080" height="480" loading="lazy" alt="">
+      </a>
+      <div>
+        <h3><a href="woody/">A Navy ship you can take apart</a></h3>
+        <p>A 3D model of USS Hershel "Woody" Williams, a 784-foot sea base, for people who know nothing about ships. Click any part to see what it does, pull the ship into pieces, or open up its helicopters, boats and engines.</p>
+        <p class="meta">three.js, all geometry built in code. <a href="https://github.com/zainhameedo/zainhameedo.github.io/tree/main/woody">Code</a></p>
+      </div>
+    </section>
+
+    <section class="work">
+      <a class="art" href="projects/plains-builders.html" tabindex="-1" aria-hidden="true">
+<!--fig:plains--><svg viewBox="0 0 480 279"><text x="0.0" y="16.0" text-anchor="start" class="cap">Homes permitted per 1,000 people a year, 2021–25</text><text x="196.0" y="50.0" text-anchor="end" class="hot">Sioux Falls</text><rect x="206" y="36" width="230.8" height="18" style="fill:var(--accent);opacity:1"/><text x="442.8" y="50.0" text-anchor="start" class="hot">12.0</text><text x="196.0" y="77.0" text-anchor="end">Nashville</text><rect x="206" y="63" width="224.3" height="18" style="fill:var(--faint);opacity:0.55"/><text x="436.3" y="77.0" text-anchor="start">11.7</text><text x="196.0" y="104.0" text-anchor="end">Phoenix</text><rect x="206" y="90" width="173.2" height="18" style="fill:var(--faint);opacity:0.55"/><text x="385.2" y="104.0" text-anchor="start">9.0</text><text x="196.0" y="131.0" text-anchor="end">Dallas</text><rect x="206" y="117" width="170.9" height="18" style="fill:var(--faint);opacity:0.55"/><text x="382.9" y="131.0" text-anchor="start">8.9</text><text x="196.0" y="158.0" text-anchor="end" class="hot">Des Moines</text><rect x="206" y="144" width="152.6" height="18" style="fill:var(--accent);opacity:1"/><text x="364.6" y="158.0" text-anchor="start" class="hot">8.0</text><text x="196.0" y="185.0" text-anchor="end" class="hot">Fargo</text><rect x="206" y="171" width="141.5" height="18" style="fill:var(--accent);opacity:1"/><text x="353.5" y="185.0" text-anchor="start" class="hot">7.4</text><text x="196.0" y="212.0" text-anchor="end">Atlanta</text><rect x="206" y="198" width="122.1" height="18" style="fill:var(--faint);opacity:0.55"/><text x="334.1" y="212.0" text-anchor="start">6.4</text><text x="196.0" y="239.0" text-anchor="end">Sun Belt median</text><rect x="206" y="225" width="102.1" height="18" style="fill:var(--faint);opacity:0.55"/><text x="314.1" y="239.0" text-anchor="start">5.3</text><text x="196.0" y="266.0" text-anchor="end">Midwest and Northeast median</text><rect x="206" y="252" width="47.4" height="18" style="fill:var(--faint);opacity:0.55"/><text x="259.4" y="266.0" text-anchor="start">2.5</text></svg><!--/fig-->
+      </a>
+      <div>
+        <h3><a href="projects/plains-builders.html">Sioux Falls permits more homes per person than Dallas</a></h3>
+        <p>Sixteen Midwest and Northeast metros permit housing faster than the typical large Sun Belt metro. Across 357 metros, more building goes with slower price growth once job growth and migration are held fixed. Without those controls the relationship disappears.</p>
+        <p class="meta">Census, BLS and Zillow data, pandas, statsmodels. <a href="https://github.com/zainhameedo/zainhameedo.github.io/blob/main/_build/plains_builders.py">Code</a></p>
+      </div>
+    </section>
+
+    <section class="work">
+      <a class="art" href="philosopher-showdown/" tabindex="-1" aria-hidden="true">
+        <img src="assets/images/philosopher-showdown.png" width="1280" height="320" loading="lazy" alt="">
+      </a>
+      <div>
+        <h3><a href="philosopher-showdown/">Philosopher Showdown</a></h3>
+        <p>Sixty philosophers, economists and scientists fight with ideas. Pick four, learn which ideas beat which, and take on the computer or a friend beside you.</p>
+        <p class="meta">Browser game · JavaScript</p>
+      </div>
+    </section>
+
+    <h2>Shorter pieces</h2>
+    <ul class="rows">
+      <li><a href="projects/economic-forecasting.html">Economic forecasts against a naive guess</a><br>A model forecasts US inflation, unemployment, output and interest rates every month since 2000, using only earlier data. Assuming no change is hard to beat.</li>
+      <li><a href="projects/learning-curves.html">Does Wright's law predict solar prices?</a><br>Fit through 2000, it does well. Fit through 2010, it predicts a 2024 price more than twice the real one.</li>
+      <li><a href="projects/money-and-prices.html">Money growth and inflation in every country</a><br>They move together above 40% a year and barely at all below 10%.</li>
+      <li><a href="projects/great-stagnation.html">US productivity since 1948</a><br>At the 1948–73 pace, Americans would produce 68% more per hour than they do.</li>
+      <li><a href="projects/us-pop-density.html">Where Americans went</a><br>State populations since 1900, and the center of population's move from Indiana to Missouri.</li>
+      <li><a href="projects/pathfinding-maze.html">Five search algorithms in one maze</a><br>BFS, DFS, Dijkstra, greedy and A* race side by side.</li>
+    </ul>
+
+    <h2 id="jobs">Experience</h2>
+    <dl class="jobs">
+      <dt>Oak Street Health</dt>
+      <dd>Medicare primary care
+        <ul>
+          <li>I work out what the business means by its own terms, write that down as tested data models, and use them to answer operators' questions.</li>
+        </ul>
+      </dd>
+      <dt>ADM</dt>
+      <dd>Statistical analyst, 2022–2025
+        <ul>
+          <li>Wrote a customer segmentation model in Python that replaced a vendor product costing more than $200,000.</li>
+          <li>Built and backtested demand forecasts, improving accuracy by 12%.</li>
+          <li>Modeled railcar freight costs for flour, soybean and corn syrup products, for use in supply network models.</li>
+          <li>Trained three analysts.</li>
+        </ul>
+      </dd>
+      <dt>University of Michigan</dt>
+      <dd>BS in economics, minor in biochemistry, 2022</dd>
+    </dl>
   </main>
-
-  <footer class="site-footer">
-    <span>Zain Hameed</span>
-    <span>Based in the United States</span>
-  </footer>
-
-  <script>
-    // Card art: a small, deterministic sketch of the supply web on the project page.
-    (function () {
-      var g = document.getElementById("art"), ns = "http://www.w3.org/2000/svg";
-      var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
-      var S = 22, P = 30, prods = [52, 100, 148];
-      function el(tag, attrs) { var e = document.createElementNS(ns, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); g.appendChild(e); return e; }
-      var ys = [], yp = [];
-      for (var i = 0; i < S; i++) ys.push(16 + i * (168 / (S - 1)));
-      for (var j = 0; j < P; j++) yp.push(16 + j * (168 / (P - 1)));
-      var hot = 9, hotParts = {};
-      for (var s = 0; s < S; s++) {
-        var k = 1 + Math.floor(rnd() * 3);
-        for (var n = 0; n < k; n++) {
-          var p = Math.min(P - 1, Math.max(0, Math.round(s * P / S + (rnd() - 0.5) * 10)));
-          if (s === hot) hotParts[p] = true;
-          el("path", { d: "M150," + ys[s] + " C270," + ys[s] + " 270," + yp[p] + " 390," + yp[p],
-            fill: "none", style: "stroke:" + (s === hot ? "var(--accent)" : "var(--faint)") + ";stroke-opacity:" + (s === hot ? 0.8 : 0.18) });
-        }
-      }
-      for (var q = 0; q < P; q++) {
-        var t = prods[Math.floor(q / P * 3)], hp = !!hotParts[q];
-        el("path", { d: "M390," + yp[q] + " C460," + yp[q] + " 460," + t + " 530," + t,
-          fill: "none", style: "stroke:" + (hp ? "var(--accent)" : "var(--faint)") + ";stroke-opacity:" + (hp ? 0.8 : 0.18) });
-      }
-      ys.forEach(function (y, i) { el("rect", { x: 146, y: y - 2, width: 4, height: 4, style: "fill:" + (i === hot ? "var(--accent)" : "var(--faint)") }); });
-      yp.forEach(function (y, i) { el("rect", { x: 387, y: y - 1.5, width: 6, height: 3, style: "fill:" + (hotParts[i] ? "var(--accent)" : "var(--faint)") }); });
-      prods.forEach(function (y) { el("rect", { x: 530, y: y - 18, width: 4, height: 36, style: "fill:var(--ink);opacity:.8" }); });
-    })();
-  </script>
 </body>
 </html>

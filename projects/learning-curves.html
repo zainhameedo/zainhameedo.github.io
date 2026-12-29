@@ -3,29 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Learning by doing · Zain Hameed</title>
+  <title>Does Wright's law predict solar prices? · Zain Hameed</title>
   <meta name="description" content="Solar modules got 500 times cheaper in fifty years, at an almost constant rate per doubling of production. Testing Wright's law out of sample.">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css">
-  <script src="../js/site.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="home" href="../">Zain Hameed</a>
-    <nav><button class="mode" type="button" aria-label="Toggle dark mode">Dark</button></nav>
-  </header>
+  <header class="site-header"><a href="../">Zain Hameed</a></header>
   <main>
     <article>
       <div class="page">
-        <h1>Learning by doing</h1>
-        <p class="lede">Solar modules got <span data-bind="factor"></span> cheaper in fifty years, at an almost constant rate for every doubling of the amount ever built. Does the rule predict, or only describe?</p>
-        <p class="byline meta">Zain Hameed · October 2026 · Data: IRENA, Nemet, Farmer and Lafond, via Our World in Data</p>
+        <h1>Does Wright's law predict solar prices?</h1>
+        <p class="lede">Solar modules got <span data-bind="factor"></span> cheaper in fifty years, falling by a similar share each time total capacity doubled. I tested whether that pattern would have predicted later prices.</p>
+        <p class="byline meta">October 2026 · Data: IRENA, Nemet, Farmer and Lafond, via Our World in Data</p>
 
-        <p>In 1936 an aeronautical engineer named Theodore Wright noticed that every time his factory's cumulative output of an airplane doubled, the labor needed to build one fell by a roughly constant fraction. The pattern has since been found in dozens of technologies, and it is now called Wright's law. It is a strange kind of regularity: it says costs depend not on time, or on research spending, but on how much of the thing has been made.</p>
-        <p>Solar photovoltaic modules are its cleanest modern case.</p>
+        <p>In 1936 an aeronautical engineer named Theodore Wright noticed that every time his factory's cumulative output of an airplane doubled, the labor needed to build one fell by a roughly constant fraction. The same pattern, now called Wright's law, has been found in dozens of technologies. Costs follow how much has ever been made, whatever the date. Solar modules are one of the best-documented cases.</p>
       </div>
 
       <figure class="wide">
@@ -38,8 +30,8 @@
       </figure>
 
       <div class="page">
-        <p>On log scales, Wright's law is a straight line, and the line fits fifty years of data with a few wobbles. Each doubling of all the solar capacity ever installed has come with a price cut of about <span data-bind="lr"></span>. Capacity has doubled <span data-bind="doublings"></span> times since 1975.</p>
-        <p>A good fit to history is cheap. Any smooth curve can be bent through fifty points after the fact. The question that matters is whether the line, drawn with only the data available at some point in the past, would have told you where prices were going.</p>
+        <p>On log scales, Wright's law is a straight line. Each doubling of all the solar capacity ever installed has come with a price cut of about <span data-bind="lr"></span>, and capacity has doubled <span data-bind="doublings"></span> times since 1975.</p>
+        <p>Fitting a line to past data is easy. The harder test is to fit it on data up to some year and see whether it predicts what came next.</p>
       </div>
 
       <figure class="wide">
@@ -56,16 +48,15 @@
       </figure>
 
       <div class="page">
-        <p>Fit on data through 1990 or 2000, the curve predicts the next two decades of prices to within about a quarter, on average, which is impressive for a single number estimated from a young industry. Fit through 2010, it misses badly: prices fell much faster in the 2010s than the old rate implied, as Chinese manufacturing scaled up, and the curve predicted a 2024 price more than twice the real one.</p>
-        <p>Two cautions follow. First, these predictions are conditional: they use the capacity that was actually built, which nobody knew in advance. Wright's law tells you the price if the industry grows, not whether it will. Second, the law is a regularity, not an explanation. David Deutsch makes this point about all such curves: an extrapolation is only as good as the reason behind it. Here the reason is that every factory, every installation and every failed batch teaches someone something, and the lessons accumulate. A regularity with a mechanism behind it can be trusted further than one without. It can still be beaten by people who learn faster than the trend, which is what happened after 2010.</p>
-        <p>The optimistic reading is Deutsch's too. Costs fell five-hundred-fold not because sunlight changed but because knowledge grew. There is no obvious reason the same can't happen to batteries, to nuclear construction or to housing, wherever enough of something is built for the lessons to compound. Where costs instead rise with experience, the curve is evidence that something is stopping the learning.</p>
+        <p>Fit on data through 1990 or 2000, the curve predicts the next two decades of prices to within about a quarter, on average. Fit through 2010, it misses badly: prices fell much faster in the 2010s than the old rate implied, as Chinese manufacturing scaled up, and the curve predicted a 2024 price more than twice the real one.</p>
+        <p>These predictions use the capacity that was actually built, which nobody knew in advance. So Wright's law can tell you the price if the industry grows, but it can't tell you whether it will grow.</p>
 
         <h2>Method</h2>
         <p class="muted">Global solar PV module prices (constant US dollars per watt) and cumulative installed capacity from Our World in Data, which combines IRENA, Nemet (2009) and Farmer and Lafond (2016). The learning rate is 1 − 2<sup>b</sup>, where b is the slope of log price on log capacity, fit by least squares. Out-of-sample predictions refit b on data through the cutoff year, then predict later prices from later capacity. Built by <a href="https://github.com/zainhameedo/zainhameedo.github.io/blob/main/_build/build_data.py">this script</a>.</p>
       </div>
     </article>
   </main>
-  <footer class="site-footer"><span>Zain Hameed</span><span><a href="../">Home</a></span></footer>
+  <footer class="site-footer"><a href="../">More projects</a><a href="mailto:zainhameed99@gmail.com">zainhameed99@gmail.com</a></footer>
   <div class="tip" id="tip" role="tooltip"></div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script src="../js/charts.js"></script>

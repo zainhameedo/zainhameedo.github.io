@@ -3,29 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Forecasts that can be wrong · Zain Hameed</title>
+  <title>Economic forecasts against a naive guess · Zain Hameed</title>
   <meta name="description" content="Twenty-five years of economic forecasts, each made with only the data available at the time, scored against the simplest possible guess.">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css">
-  <script src="../js/site.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="home" href="../">Zain Hameed</a>
-    <nav><button class="mode" type="button" aria-label="Toggle dark mode">Dark</button></nav>
-  </header>
+  <header class="site-header"><a href="../">Zain Hameed</a></header>
   <main>
     <article>
       <div class="page">
-        <h1>Forecasts that can be wrong</h1>
+        <h1>Economic forecasts against a naive guess</h1>
         <p class="lede">Twenty-five years of economic forecasts, each made with only the data available at the time, scored against the simplest possible guess.</p>
-        <p class="byline meta">Zain Hameed · 2025, rewritten October 2026 · Data: FRED</p>
+        <p class="byline meta">2025, rewritten October 2026 · Data: FRED</p>
 
-        <p>The earlier version of this page fit forecasting models to the whole history of a series and showed how well they tracked it. That is the easy test, and it proves very little. A model that has already seen the answer will always look good. Popper's point applies: a claim earns its keep only by surviving a test it could have failed.</p>
-        <p>So here is the hard test. For every month from January 2000 on, I fit a model using only the data published up to that month, forecast the next one to twelve months, and wait to see what happened. The model is an autoregression on the level of the series, refit at every step. It competes with two forecasts that need no model at all: <em>no change</em>, which says next year looks like this month, and the <em>ten-year average</em>.</p>
+        <p>For every month from January 2000 on, I fit a model using only data up to that month and forecast the next one to twelve months. The model is an autoregression on the level of the series, refit at every step. It competes with two forecasts that need no model: <em>no change</em>, which says next year looks like this month, and the <em>ten-year average</em>.</p>
       </div>
 
       <figure class="wide">
@@ -42,7 +34,7 @@
       </figure>
 
       <div class="page">
-        <p>Pick unemployment and look at 2020. In April 2020 unemployment hit 14.8%, and the model, which had learned from sixty years of slow-moving data, did the arithmetic it was built to do: it forecast <span data-bind="covid"></span> unemployment a year later. The answer was 6.1%. The "no change" forecast was also badly wrong, but only by the size of the shock, not by multiples of it.</p>
+        <p>Pick unemployment and look at 2020. In April 2020 unemployment hit 14.8%. The model had been fit to sixty years of slow-moving data, and it forecast <span data-bind="covid"></span> unemployment a year later. The answer was 6.1%. "No change" was also badly wrong, but by much less.</p>
       </div>
 
       <figure class="wide">
@@ -54,21 +46,21 @@
       </figure>
 
       <div class="page">
-        <h2>What survives</h2>
+        <h2>Results by series</h2>
         <ul>
-          <li><b>The federal funds rate is close to unforecastable by this kind of model.</b> "No change" beats it about two months in three, because the rate moves in discrete steps that a committee announces, and nothing in the rate's own history says when.</li>
-          <li><b>Inflation is forecastable a few months out and not much beyond.</b> The model beats "no change" at one and three months. At a year, the plain ten-year average beats both: inflation does revert, more slowly than the model expects and faster than "no change" assumes.</li>
-          <li><b>Industrial production is where the model earns its keep,</b> beating "no change" at every horizon, because growth rates swing and then settle. Even here, a year out, the ten-year average is about as good.</li>
-          <li><b>Unemployment is a story about one month.</b> Excluding 2020 and 2021, the model edges out "no change" at every horizon. Including them, it loses badly. Which of those numbers you report is a choice, and it should be made before seeing the results, not after.</li>
+          <li><b>Federal funds rate.</b> "No change" beats the model about two months in three. The rate moves in steps that a committee announces, and its own history doesn't say when.</li>
+          <li><b>Inflation.</b> The model beats "no change" at one and three months. At a year, the ten-year average beats both.</li>
+          <li><b>Industrial production.</b> The model beats "no change" at every horizon, because growth rates swing and then settle. A year out, the ten-year average is about as good.</li>
+          <li><b>Unemployment.</b> Leaving out 2020 and 2021, the model narrowly beats "no change" at every horizon. Including them, it loses badly, so I show both.</li>
         </ul>
-        <p>The general lesson is old and still neglected. Most of what is forecastable in these series is persistence, which a naive guess captures for free. A forecasting method should be judged by how much it adds to that, out of sample, and the answer is usually "a little, sometimes." That is not a reason to stop forecasting. It is a reason to show the benchmark every time.</p>
+        <p>Most of what can be forecast in these series is persistence, and a naive guess captures that for free. The model adds a little, sometimes.</p>
 
         <h2>Method</h2>
         <p class="muted">Monthly data from FRED: unemployment rate (UNRATE), CPI inflation computed as the 12-month change in CPIAUCSL, industrial production growth as the 12-month change in INDPRO, and the effective federal funds rate (FEDFUNDS). The model is an AR(13) with a constant (AR(4) for the funds rate) fit by least squares on all data from 1960 to the forecast origin, refit every month; multi-step forecasts are iterated. Data revisions are ignored: the model sees today's vintage of past data, which flatters it slightly. The build script is in <a href="https://github.com/zainhameedo/zainhameedo.github.io/blob/main/_build/build_data.py">the site repository</a>.</p>
       </div>
     </article>
   </main>
-  <footer class="site-footer"><span>Zain Hameed</span><span><a href="../">Home</a></span></footer>
+  <footer class="site-footer"><a href="../">More projects</a><a href="mailto:zainhameed99@gmail.com">zainhameed99@gmail.com</a></footer>
   <div class="tip" id="tip" role="tooltip"></div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script src="../js/charts.js"></script>

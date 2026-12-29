@@ -3,31 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Money and prices · Zain Hameed</title>
+  <title>Money growth and inflation in every country · Zain Hameed</title>
   <meta name="description" content="Sixty years of money growth and inflation in every country with data. Where Friedman's rule holds, and where it fades.">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css">
-  <script src="../js/site.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="home" href="../">Zain Hameed</a>
-    <nav><button class="mode" type="button" aria-label="Toggle dark mode">Dark</button></nav>
-  </header>
+  <header class="site-header"><a href="../">Zain Hameed</a></header>
   <main>
     <article>
       <div class="page">
-        <h1>Money and prices</h1>
-        <p class="lede">Sixty years of money growth and inflation in every country with data. Where Friedman's rule holds, and where it fades.</p>
-        <p class="byline meta">Zain Hameed · October 2026 · Data: World Bank</p>
+        <h1>Money growth and inflation in every country</h1>
+        <p class="lede">Across sixty years of data, inflation tracks money growth closely when both are high and hardly at all when both are low.</p>
+        <p class="byline meta">October 2026 · Data: World Bank</p>
 
-        <blockquote class="pull">Inflation is always and everywhere a monetary phenomenon.<cite>Milton Friedman, 1963</cite></blockquote>
-
-        <p>Friedman's sentence is often quoted as a slogan, but it is also a prediction you can check. If a country's money supply grows faster than its output, the difference should show up as rising prices, roughly one for one, over periods long enough for the short-run noise to wash out. That is a bold claim in Popper's sense. It names a number, and the world could easily have refused to match it.</p>
-        <p>The test below uses every country the World Bank reports, averaged by decade: <span data-bind="n"></span> country-decades from the 1960s to the 2020s. On the horizontal axis is how fast broad money grew minus how fast real output grew. On the vertical axis is inflation. If Friedman is right, the points should sit on the diagonal.</p>
+        <p>Milton Friedman said in 1963 that "inflation is always and everywhere a monetary phenomenon." If that's right, a money supply growing faster than output should show up as higher prices, roughly one for one, once you average over enough years.</p>
+        <p>I used every country the World Bank reports, averaged by decade: <span data-bind="n"></span> country-decades from the 1960s to the 2020s. The horizontal axis is money growth minus real output growth, and the vertical axis is inflation. If Friedman is right, the points sit on the diagonal.</p>
       </div>
 
       <figure class="wide">
@@ -48,7 +39,7 @@
       </figure>
 
       <div class="page">
-        <p>Over the whole sample, the fit is remarkable: a slope of <span data-bind="allSlope"></span> and a correlation of <span data-bind="allCorr"></span>. But that summary is carried by the high-inflation cases, and the interesting part is what happens when you split them up.</p>
+        <p>Over the whole sample the slope is <span data-bind="allSlope"></span> and the correlation is <span data-bind="allCorr"></span>. The high-inflation cases carry most of that, so the table splits them out.</p>
       </div>
 
       <figure class="wide">
@@ -56,9 +47,9 @@
       </figure>
 
       <div class="page">
-        <p>Above 40% a year, money growth and inflation move together almost exactly. Few relationships in macroeconomics fit this well. Every very high inflation in the data, from Bolivia and Peru in the 1980s to Brazil and the post-Soviet economies in the 1990s, comes with money growth of about the same size.</p>
-        <p>Below 10%, the relationship nearly disappears. That is not evidence against the quantity theory so much as evidence about what it leaves out. When money grows slowly, the noise in how much money people want to hold (velocity, in the jargon) is as large as the signal. Financial innovation changes what counts as money. And central banks that target inflation adjust the money supply to hit their target, so money becomes a response to inflation as much as a cause. The rule is a law about large numbers that gets drowned out in small ones.</p>
-        <p>That is a more useful conclusion than either "Friedman was right" or "monetarism failed." If you are trying to explain 200% inflation, start with the central bank's balance sheet. If you are trying to explain why inflation was 3% rather than 2%, money growth alone won't tell you.</p>
+        <p>Above 40% a year, money growth and inflation move together almost exactly. Every very high inflation in the data, from Bolivia and Peru in the 1980s to Brazil and the post-Soviet economies in the 1990s, comes with money growth of about the same size.</p>
+        <p>Below 10%, the relationship nearly disappears. At low rates, swings in how much money people want to hold are as large as the growth in money itself. Central banks that target inflation also adjust the money supply to hit the target, so causation runs both ways.</p>
+        <p>So money growth is a good place to start if you're explaining 200% inflation. It won't tell you why inflation was 3% and not 2%.</p>
       </div>
 
       <figure class="wide">
@@ -79,7 +70,7 @@
       </div>
     </article>
   </main>
-  <footer class="site-footer"><span>Zain Hameed</span><span><a href="../">Home</a></span></footer>
+  <footer class="site-footer"><a href="../">More projects</a><a href="mailto:zainhameed99@gmail.com">zainhameed99@gmail.com</a></footer>
   <div class="tip" id="tip" role="tooltip"></div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script src="../js/charts.js"></script>

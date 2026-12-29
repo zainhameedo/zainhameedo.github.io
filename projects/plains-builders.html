@@ -3,31 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plains builders · Zain Hameed</title>
-  <meta name="description" content="Sioux Falls permits more homes per resident than Dallas, Phoenix or Atlanta. Sixteen Midwest and Northeast metros build at Sun Belt rates, and the places that build see slower price growth once demand is held fixed.">
+  <title>Sioux Falls permits more homes per person than Dallas · Zain Hameed</title>
+  <meta name="description" content="Sixteen Midwest and Northeast metros permit housing faster than the typical large Sun Belt metro. What that goes with, across 357 metros.">
   <meta property="og:title" content="Plains builders">
   <meta property="og:description" content="Sioux Falls permits more homes per resident than Dallas, Phoenix or Atlanta.">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css">
-  <script src="../js/site.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="home" href="../">Zain Hameed</a>
-    <nav><button class="mode" type="button" aria-label="Toggle dark mode">Dark</button></nav>
-  </header>
+  <header class="site-header"><a href="../">Zain Hameed</a></header>
   <main>
     <article>
       <div class="page">
-        <h1>Plains builders</h1>
-        <p class="lede">Sioux Falls permits more homes per resident than Dallas, Phoenix or Atlanta. It isn't alone: a band of Midwest metros builds at Sun Belt rates, and nobody talks about them.</p>
-        <p class="byline meta">Zain Hameed · December 2026 · Data: Census Bureau, BLS, Zillow</p>
+        <h1>Sioux Falls permits more homes per person than Dallas</h1>
+        <p class="lede">It also beats Phoenix, Atlanta and Nashville. Several other Midwest metros build at Sun Belt rates too.</p>
+        <p class="byline meta">December 2026 · Data: Census Bureau, BLS, Zillow</p>
 
-        <p>The places Americans associate with housing growth are a short list: Austin, Phoenix, Nashville, the Carolinas, most of Florida. Every ranking of building permits per resident puts the same names on top, because the Sun Belt really does build the most. But "the most" is an average, and averages hide a few places that are doing something unusual for their region.</p>
-        <p>I took every metropolitan area with at least 100,000 people, <span data-bind="n"></span> in all, and counted the homes each permitted per 1,000 residents per year from 2021 through 2025. The median Sun Belt metro over 250,000 people permitted <span data-bind="sb"></span>. The median Midwest or Northeast metro permitted <span data-bind="mw"></span>. Then I looked for the Midwest and Northeast metros that beat the Sun Belt median anyway. There are <span data-bind="nb"></span>.</p>
+        <p>I took all <span data-bind="n"></span> metropolitan areas with at least 100,000 people and counted the homes each permitted per 1,000 residents per year from 2021 through 2025. The median Sun Belt metro over 250,000 people permitted <span data-bind="sb"></span>. The median Midwest or Northeast metro permitted <span data-bind="mw"></span>. But <span data-bind="nb"></span> Midwest and Northeast metros beat the Sun Belt median.</p>
       </div>
 
       <div class="page">
@@ -49,11 +41,11 @@
       </figure>
 
       <div class="page">
-        <p>The list has two kinds of place in it. One is the college town: Lafayette (Purdue), Bloomington (Indiana), Iowa City. A university that keeps growing enrollment needs apartments, and about 70% of what Lafayette and Bloomington permitted was in buildings of five or more units. That is building, but it is a special case.</p>
-        <p>The other kind is more interesting. Sioux Falls, Rapid City, Fargo, Des Moines, Omaha and Lincoln are regional capitals of the northern Plains, with no flagship campus setting the pace. They permit apartments at rates that would be unremarkable in Texas: <span data-bind="sfmf"></span> of what Sioux Falls permitted from 2021 to 2025 was in buildings of five or more units, more than in Austin or Dallas.</p>
+        <p>Some of these are college towns: Lafayette (Purdue), Bloomington (Indiana), Iowa City. Growing enrollment needs apartments, and about 70% of what Lafayette and Bloomington permitted was in buildings of five or more units.</p>
+        <p>The rest of the top group are regional capitals of the northern Plains: Sioux Falls, Rapid City, Fargo, Des Moines, Omaha and Lincoln. In Sioux Falls, <span data-bind="sfmf"></span> of homes permitted from 2021 to 2025 were in buildings of five or more units, a higher share than in Austin or Dallas.</p>
 
-        <h2>Not a pandemic blip</h2>
-        <p>A five-year average could be one boom year. It isn't. The chart below shows each year's permits per resident from 2010. Sioux Falls, Fargo and Des Moines have each permitted more homes per resident than the median Sun Belt metro in every one of those sixteen years. Fargo's peak came in 2014, during the oil boom next door; Sioux Falls' came in 2022.</p>
+        <h2>Year by year</h2>
+        <p>This isn't one boom year. Sioux Falls, Fargo and Des Moines have each permitted more homes per resident than the median Sun Belt metro in every year since 2010. Fargo peaked in 2014, during the oil boom next door, and Sioux Falls in 2022.</p>
       </div>
 
       <figure class="wide">
@@ -70,9 +62,9 @@
       </figure>
 
       <div class="page">
-        <h2>Does building buy anything?</h2>
-        <p>The YIMBY claim is that more housing means slower price growth. Put every metro's permits next to its home-value growth since December 2019 and the claim seems to fail. The relationship is flat: the slope is <span data-bind="b_raw"></span> percentage points of annual price growth per extra permit per 1,000 residents, indistinguishable from zero.</p>
-        <p>That flat line is what you should expect even if building works, because the places that build are the places people want to move to. Demand raises prices and also draws builders, so in a raw comparison the two effects cancel. The fix is to compare places with similar demand. I regress price growth on permits while holding fixed private job growth (2019 to 2025), net domestic and international migration (2021 to 2025), metro size and census region. Toggle the chart to see what that does.</p>
+        <h2>Building and home prices</h2>
+        <p>If more housing slows price growth, metros that permit more should have seen smaller price increases since December 2019. In the raw data they haven't. The slope is <span data-bind="b_raw"></span> percentage points of annual price growth per extra permit per 1,000 residents, indistinguishable from zero.</p>
+        <p>But places that build tend to be places people want to move to, and that demand raises prices too. So I regress price growth on permits while holding fixed private job growth (2019 to 2025), net domestic and international migration (2021 to 2025), metro size and census region. The buttons switch between the two.</p>
       </div>
 
       <figure class="wide">
@@ -93,20 +85,20 @@
         <p>Once demand is held fixed, the slope is <span data-bind="b_ctl"></span> (standard error <span data-bind="se_ctl"></span>). Each additional home permitted per 1,000 residents a year goes with about a fifth of a point less home-value growth a year. Among Midwest and Northeast metros alone it is <span data-bind="b_mw"></span>. Sioux Falls permits roughly <span data-bind="sfgap"></span> more homes per 1,000 residents than the median Midwest metro. At that slope, that is worth about <span data-bind="sfpp"></span> a year of slower price growth. In the adjusted chart, Sioux Falls sits about one and a half points below the average metro's price growth, even though it gained people faster than any other metro in the Midwest.</p>
         <table class="tbl" id="regtbl"></table>
 
-        <h2>What this doesn't show</h2>
+        <h2>Limits</h2>
         <ul>
-          <li><b>It isn't a causal estimate.</b> The controls absorb measured demand, not all of it. If cities that expect slower price growth also permit more, for reasons the controls miss, the slope is biased. A cleaner design would need something that shifts building without shifting demand, like a zoning reform with a clear date.</li>
+          <li><b>It isn't a causal estimate.</b> The controls absorb the demand I can measure. If cities that expect slower price growth also permit more, for reasons the controls miss, the slope is biased. A better design would use something that shifts building without shifting demand, like a zoning reform with a clear date.</li>
           <li><b>Permits aren't completions.</b> Some permitted units are never built, and apartments take two years or more to finish. Five-year averages smooth this out but don't remove it.</li>
           <li><b>Zillow's index covers single-family homes and condos, not rents.</b> Most of what the Plains builders permit is apartments, so the rent effect may be larger than this shows.</li>
-          <li><b>The newest population estimates were revised.</b> The Census Bureau changed how it estimates immigration in Vintage 2025, which moved some metros' totals a lot. That is why the demand controls separate domestic from international migration and the ranking uses permits, which are counted, not estimated.</li>
-          <li><b>Why the Plains build this much is a separate question.</b> Flat land, fast annexation, permissive zoning and cheap infrastructure are all candidates. This page only establishes that they do.</li>
+          <li><b>The newest population estimates were revised.</b> The Census Bureau changed how it estimates immigration in Vintage 2025, which moved some metros' totals a lot. That is why the demand controls separate domestic from international migration and the ranking uses permits, which are counted.</li>
+          <li><b>It doesn't explain why the Plains build this much.</b> Flat land, fast annexation, permissive zoning and cheap infrastructure are all candidates.</li>
         </ul>
 
         <p class="muted">Annual county building permits from the Census Bureau's Building Permits Survey, 2010 to 2025. County population and components of change from Census Vintage 2019 and Vintage 2025 estimates. Private employment from BLS QCEW annual averages, 2019 and 2025. Home values from the Zillow Home Value Index (middle tier, smoothed, seasonally adjusted), December 2019 to <span data-bind="hvm"></span>. Counties are grouped into 2023 metropolitan statistical areas. Pay is total private wages divided by private employment. Built by <a href="https://github.com/zainhameedo/zainhameedo.github.io/blob/main/_build/plains_builders.py">this script</a>, which downloads every source file itself.</p>
       </div>
     </article>
   </main>
-  <footer class="site-footer"><span>Zain Hameed</span><span><a href="../">Home</a></span></footer>
+  <footer class="site-footer"><a href="../">More projects</a><a href="mailto:zainhameed99@gmail.com">zainhameed99@gmail.com</a></footer>
   <div class="tip" id="tip" role="tooltip"></div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script src="../js/charts.js"></script>
@@ -165,9 +157,9 @@
       const refs = D.sunbelt_refs.map((n) => by.get(n));
       const x = d3.scaleLinear().domain([0, d3.max([...rows, ...refs], (d) => d.permits_pc) * 1.04]).range([ml, W - mr]);
       s.append("g").attr("class", "axis").attr("transform", `translate(0,${top + rows.length * rowH + 4})`).call(d3.axisBottom(x).ticks(6).tickSizeOuter(0));
-      [[D.ref.sunbelt_median, "SUN BELT MEDIAN"], [D.ref.sunbelt_p75, "75TH PCTL"]].forEach(([v, l], i) => {
+      [[D.ref.sunbelt_median, "Sun Belt median"], [D.ref.sunbelt_p75, "75th percentile"]].forEach(([v, l], i) => {
         s.append("line").attr("x1", x(v)).attr("x2", x(v)).attr("y1", top - 6).attr("y2", top + rows.length * rowH).style("stroke", "var(--blue)").style("stroke-dasharray", i ? "2 3" : "5 3");
-        s.append("text").attr("x", x(v) + 4).attr("y", top - 9 + i * 0).attr("text-anchor", i ? "start" : "end").attr("dx", i ? 0 : -8).style("fill", "var(--blue)").style("font-family", "var(--mono)").style("font-size", "9.5px").text(l);
+        s.append("text").attr("x", x(v) + 4).attr("y", top - 9 + i * 0).attr("text-anchor", i ? "start" : "end").attr("dx", i ? 0 : -8).style("fill", "var(--blue)").style("font-size", "9.5px").text(l);
       });
       // Sun Belt boomtowns as labelled ticks above the bars; stagger labels that would collide.
       let lastX = -Infinity, lane = 0;
@@ -178,8 +170,8 @@
         lastX = px;
         const ty = 9 + lane * 10;
         s.append("line").attr("x1", px).attr("x2", px).attr("y1", ty + 3).attr("y2", top - 4).style("stroke", "var(--faint)").style("stroke-dasharray", "1 2");
-        s.append("text").attr("x", px).attr("y", ty).attr("text-anchor", "middle").style("font-size", "9.5px").style("font-family", "var(--mono)")
-          .text((narrow ? ({Austin:"AUS",Nashville:"NSH",Dallas:"DAL",Phoenix:"PHX",Atlanta:"ATL"})[short(r.name)] : short(r.name).toUpperCase()) + " " + f1(r.permits_pc));
+        s.append("text").attr("x", px).attr("y", ty).attr("text-anchor", "middle").style("font-size", "9.5px")
+          .text((narrow ? ({Austin:"AUS",Nashville:"NSH",Dallas:"DAL",Phoenix:"PHX",Atlanta:"ATL"})[short(r.name)] : short(r.name)) + " " + f1(r.permits_pc));
       });
       const g = s.append("g").selectAll("g").data(rows).join("g").attr("transform", (d, i) => `translate(0,${top + i * rowH})`)
         .on("mousemove", (ev, d) => Z.tip(tipHtml(d), ev)).on("mouseleave", Z.untip);
@@ -242,7 +234,7 @@
       s.append("line").attr("x1", x(x0)).attr("x2", x(x1)).attr("y1", y(my + b * (x0 - mx))).attr("y2", y(my + b * (x1 - mx)))
         .style("stroke", "var(--ink)").style("stroke-width", 1.75).style("stroke-dasharray", "6 4");
       s.append("text").attr("x", x(x1) - 4).attr("y", y(my + b * (x1 - mx)) - 8).attr("text-anchor", "end").attr("class", "halo")
-        .style("fill", "var(--ink)").style("font-family", "var(--mono)").text("SLOPE " + sgn(b));
+        .style("fill", "var(--ink)").text("Slope " + sgn(b));
       ["Sioux Falls, SD-MN", "Fargo, ND-MN", "Des Moines, IA", "Austin, TX"].map((n) => by.get(n)).filter((d) => d && d[kx] != null).forEach((d) => {
         s.append("text").attr("x", x(d[kx]) + r(d.pop2025) + 3).attr("y", y(d[ky]) + 3).attr("class", "halo").style("font-size", "10px").style("fill", "var(--ink)").text(short(d.name));
       });

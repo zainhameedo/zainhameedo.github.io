@@ -3,28 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The great stagnation, measured · Zain Hameed</title>
+  <title>US productivity since 1948 · Zain Hameed</title>
   <meta name="description" content="American productivity grew 2.8% a year for a quarter century after the war, then about half that. What the gap adds up to.">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css">
-  <script src="../js/site.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="home" href="../">Zain Hameed</a>
-    <nav><button class="mode" type="button" aria-label="Toggle dark mode">Dark</button></nav>
-  </header>
+  <header class="site-header"><a href="../">Zain Hameed</a></header>
   <main>
     <article>
       <div class="page">
-        <h1>The great stagnation, measured</h1>
-        <p class="lede">American productivity grew 2.8% a year for a quarter century after the war, then about half that. What the gap adds up to.</p>
-        <p class="byline meta">Zain Hameed · October 2026 · Data: Bureau of Labor Statistics and BEA via FRED, Penn World Table</p>
+        <h1>US productivity since 1948</h1>
+        <p class="lede">Output per hour grew 2.8% a year for a quarter century after the war, then about half that.</p>
+        <p class="byline meta">October 2026 · Data: Bureau of Labor Statistics and BEA via FRED, Penn World Table</p>
 
-        <p>In 2011 Tyler Cowen argued that the United States had spent the twentieth century harvesting low-hanging fruit: free land, a backlog of transformative inventions, and a population that could be sent to school for the first time. By the 1970s most of that fruit had been eaten, and growth slowed. The argument was controversial, but its central number is not. Here it is.</p>
+        <p>In <em>The Great Stagnation</em> (2011), Tyler Cowen argued that the United States had used up its easy sources of growth by the 1970s: free land, a backlog of big inventions, and a population that could be sent to school for the first time. This page measures the slowdown he was describing.</p>
       </div>
 
       <figure class="wide">
@@ -40,8 +33,8 @@
       </figure>
 
       <div class="page">
-        <p>On a log scale, a constant growth rate is a straight line, and the chart is two slopes with a detour. From 1948 to 1973 output per hour grew <span data-bind="g0"></span> a year. From 1973 to 1995 it grew <span data-bind="g1"></span>. A burst between 1995 and 2005, when computers and the internet finally showed up in the productivity statistics, ran at <span data-bind="g2"></span>, and then the slow pace returned.</p>
-        <p>Had the postwar pace simply continued, American workers would now produce <span data-bind="gap"></span> more per hour than they do. That is not a forecast or a model. It is the arithmetic of a rate that held for twenty-five years and then stopped.</p>
+        <p>On a log scale, constant growth is a straight line. From 1948 to 1973 output per hour grew <span data-bind="g0"></span> a year, and from 1973 to 1995 it grew <span data-bind="g1"></span>. It sped up to <span data-bind="g2"></span> between 1995 and 2005, as computers and the internet spread, and then slowed again.</p>
+        <p>If the 1948–73 pace had continued, American workers would now produce <span data-bind="gap"></span> more per hour than they do.</p>
       </div>
 
       <figure class="wide">
@@ -57,11 +50,11 @@
       </figure>
 
       <div class="page">
-        <p>Total factor productivity tells the same story more starkly. It is the closest thing economics has to a measure of new ideas put to work, and in both slow eras it grew at about a quarter of a percent a year. Some of the slowdown may be mismeasurement, since a free search engine adds little to GDP. But the slowdown started in the 1970s, decades before the goods that are hardest to measure arrived.</p>
-        <p>Since 2019 productivity has grown <span data-bind="g4"></span> a year. It is tempting to call that the start of a new burst. Six years is too short to say, and productivity figures get revised. The honest position is to write down now what would count as evidence, so it can't be redefined later: say, another five years above 2%.</p>
+        <p>Total factor productivity slowed even more. In both slow eras it grew about a quarter of a percent a year. Some of that may be mismeasurement, since a free search engine adds little to GDP, but the slowdown started in the 1970s, decades before the goods that are hardest to measure.</p>
+        <p>Since 2019 productivity has grown <span data-bind="g4"></span> a year. Six years is too short to call a new boom, and these figures get revised. Another five years above 2% would convince me.</p>
 
-        <h2>Why the decimal point matters</h2>
-        <p>Cowen's later book, <em>Stubborn Attachments</em>, makes the moral case: because growth compounds, small differences in the rate become large differences in how people live, and they keep growing. A growth rate is a fact about the future that most people never think about.</p>
+        <h2>What one percentage point does</h2>
+        <p>Small differences in the growth rate compound. Move the slider to see what a rate does to average income over 75 years.</p>
       </div>
 
       <figure class="wide">
@@ -78,14 +71,14 @@
       </figure>
 
       <div class="page">
-        <p>The gap between 1% and 2% growth, the gap between the stagnant eras and the good ones, is the gap between a child born today being about twice as rich at seventy-five as the average American is now, or more than four times as rich. Few economic questions have stakes that large, and few get less attention.</p>
+        <p>At 1% a year, a child born today would be about twice as rich at seventy-five as the average American is now. At 2%, more than four times as rich.</p>
 
         <h2>Method</h2>
         <p class="muted">Labor productivity is FRED series OPHNFB (output per hour of all persons, nonfarm business sector), quarterly. Era growth rates are compound annual rates between annual averages. The counterfactual extends the 1948–73 compound rate from 1973. Total factor productivity is RTFPNAUSA632NRUG (Penn World Table, constant national prices). Real GDP per capita is A939RX0Q048SBEA. Built by <a href="https://github.com/zainhameedo/zainhameedo.github.io/blob/main/_build/build_data.py">this script</a>.</p>
       </div>
     </article>
   </main>
-  <footer class="site-footer"><span>Zain Hameed</span><span><a href="../">Home</a></span></footer>
+  <footer class="site-footer"><a href="../">More projects</a><a href="mailto:zainhameed99@gmail.com">zainhameed99@gmail.com</a></footer>
   <div class="tip" id="tip" role="tooltip"></div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script src="../js/charts.js"></script>
