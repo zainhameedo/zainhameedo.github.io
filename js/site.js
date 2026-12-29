@@ -22,7 +22,7 @@
 
   // Drawing numbers and revisions for each sheet. Keyed by the last path segment.
   var SHEETS = {
-    "": ["ZH-000", "C", "2026-12-19"],
+    "": ["ZH-000", "D", "2026-12-28"],
     "plains-builders.html": ["ZH-01", "A", "2026-12-19"],
     "materiel": ["ZH-02", "A", "2026-10-26"],
     "money-and-prices.html": ["ZH-03", "A", "2026-10-26"],
