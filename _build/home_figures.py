@@ -1,6 +1,6 @@
 """Draws the home page's three charts from the project data and writes them into index.html.
 Usage: python _build/home_figures.py"""
-import json, math, pathlib, re
+import json, math, pathlib, re, urllib.request
 
 root = pathlib.Path(__file__).resolve().parent.parent
 load = lambda p: json.loads((root / p).read_text())
@@ -54,7 +54,7 @@ def materiel():
 
 
 def squeezed():
-    eps = load("squeezed/data.json")["episodes"]
+    eps = json.load(urllib.request.urlopen("https://raw.githubusercontent.com/zainhameedo/squeezed/main/data.json"))["episodes"]
     l, r, t, b, h = 34, 8, 34, 40, 330
     x = lambda v: l + v / 100 * (W - l - r)
     y = lambda v: h - b - (math.log(v) - math.log(0.8)) / (math.log(6) - math.log(0.8)) * (h - b - t)
